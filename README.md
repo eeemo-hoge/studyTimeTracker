@@ -23,6 +23,7 @@ g++ main.cpp
 
 ## Images
 
+![studyTimeTracker](image/image.png)
 
 ## Features 
 The design is memory-efficient: it avoids using simple `int` or `char` types and instead uses `std::int32_t` or `std::int16_t` for integer values.
