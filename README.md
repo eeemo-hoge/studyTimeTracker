@@ -21,6 +21,9 @@ g++ main.cpp
 
 ./a.out
 
+## Images
+
+
 ## Features 
 The design is memory-efficient: it avoids using simple `int` or `char` types and instead uses `std::int32_t` or `std::int16_t` for integer values.
 
